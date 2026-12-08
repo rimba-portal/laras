@@ -13,12 +13,7 @@ class ProcessApiDataJob implements ShouldQueue
 {
     use Queueable;
 
-    public ApiData $data;
-
-    public function __construct(ApiData $data)
-    {
-        $this->data = $data;
-    }
+    public function __construct(public ApiData $data) {}
 
     public function handle(): void
     {
